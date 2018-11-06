@@ -158,3 +158,35 @@ If you dont received that output, go to the troubleshooting page and look for he
 You may find the generated files in the `dist` folder that has been created. There you can find your transpiled `MyAwesomeAddon.lua`, the `.toc` file according to your addon and the embedded framework. Copy this files into your WoW `addon` folder and start the game!
 
 Watch for the generated output on the default console and be happy 👍 
+
+### **Tip: Speed up the transpiling and testing process**
+
+There are two ways to speed up this transpiling process.
+
+#### **1.** Create an alias for the transpiling command in the `package.json` file.
+```js
+{
+// ....
+  "scripts": {
+    // add this line of code
+    "start": "./node_modules/.bin/qhun-transpiler -p ./qhun-transpiler.json",
+  },
+// ....
+}
+```
+
+You can now start the transpiling process by typing the following command:
+
+```bash
+$ npm start
+```
+
+#### **2.** Create a symbolic link from the `dist` folder to your `addon` folder.
+
+On Windows (You need to open the terminal as administrator):
+
+```bash
+$ mklink /D "C:/path/to/wow/addon/MyAwesomeAddon" "C:/path/to/your/addon/source/dist"
+```
+
+The content of your `dist` folder will now be visible in `addon/MyAwesomeAddon` and can be read by the WoW client.
