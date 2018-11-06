@@ -18,7 +18,7 @@ To install dependencies in a Node.js environment you have to use the console `Vi
 
 ```shell
 $ npm init -y    # this will create a package.json file for you
-$ npm install --save-dev @wartoshika/wow-QhunCoreTS @wartoshika/wow-declarations     # this will install the framework and wow api declarations
+$ npm install --save-dev @wartoshika/wow-QhunCoreTS @wartoshika/wow-declarations @wartoshika/qhun-transpiler     # this will install the framework, wow api declarations and the transpiler
 ```
 
 You may noticed that a directory called `node_modules` has been created. This is the place where Node.js stores installed dependencies and add them to your `package.json` file.
