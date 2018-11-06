@@ -89,3 +89,48 @@ To get a deeper unterstanding of what the `tsconfig.json` file does, visit the [
 ```
 
 After changing the placeholder text and saving the file, you shoule be able to start building the actual addon. If you want to get a deeper understanding of the `qhun-transpiler.json` file, read the [documentation](https://github.com/wartoshika/qhun-transpiler#requirements-and-usage-when-using-the-json-based-setup).
+
+## Hello world addon
+
+> Ready to rumble, let talk about code.
+
+You should start by creating a source folder called `src` and create a file eg. `MyAwesomeAddon.ts`. The `.ts` extension shows your IDE that this is a Typescript file so syntax highlighting andautocompletion will start working.
+
+```ts
+import { QhunAddon, bootstrapAddon } from "@wartoshika/wow-qhun-core-ts/src/core";
+
+@QhunAddon()
+class MyCoolAddon {
+
+    constructor() {
+
+        print("Hello World of Warcraft", "This is my Typescript addon!");
+    }
+}
+
+bootstrapAddon(MyCoolAddon);
+```
+
+Step by step explanation:
+- `@QhunAddon` is the entrypoint of your Addon.
+- Declaring a class named `MyCoolAddon` with a constructor function
+- Print your hello world string onto the default console in your WoW client
+- Finally the function call to bootstrapAddon outside of your class context will bootstrap your declared addon class by handleing over your class name.
+
+You may noticed the usage of the `print` function. **Every LUA and WoW function is available in the Typescript context**!.
+
+Your project structure should now reflect the current following:
+
+```text
+yourAddon/
+    - node_modules/
+    - src/
+      - MyAwesomeAddon.ts
+    - package-lock.json
+    - package.json
+    - qhun-transpiler.json
+    - tsconfig.json
+```
+
+If this is the case, you are ready to transpile the Typescript source code into LUA.
+
