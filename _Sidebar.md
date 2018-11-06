@@ -3,7 +3,7 @@
     - [Dependency management](https://github.com/wartoshika/wow-QhunCoreTS/wiki/Getting-started#dependency-management)
     - [Configure environment](https://github.com/wartoshika/wow-QhunCoreTS/wiki/Getting-started#configure-environment)
     - [Hello world addon](https://github.com/wartoshika/wow-QhunCoreTS/wiki/Getting-started#hello-world-addon)
-    - Transpiling to LUA and run with the WoW client
+    - [Transpiling to LUA and run with the WoW client](https://github.com/wartoshika/wow-QhunCoreTS/wiki/Getting-started#transpiling-to-lua-and-run-with-the-wow-client)
 - What is Typescript and why i choose Typescript
 - Available modules
     - Core
