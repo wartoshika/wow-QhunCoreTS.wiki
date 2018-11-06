@@ -134,3 +134,27 @@ yourAddon/
 
 If this is the case, you are ready to transpile the Typescript source code into LUA.
 
+## Transpiling to LUA and run with the WoW client
+
+Last but not least you need to transpile this code into a WoW understandable language. The transpiler software supports WoW per design, no worry about issues with unsupported functions. If you used a function of the Typescript universe - that is not supported by the transpiler - you will be notified at transpiling time.
+
+To transpile your addon you need to run the following statement from your console:
+
+```bash
+$ ./node_modules/.bin/qhun-transpiler -p ./qhun-transpiler.json
+```
+
+There should now be the following output on your console:
+
+```bash
+Added @wartoshika/wow-qhun-core-ts as external module.
+Successfully transpiled 1 files.
+```
+
+If you dont received that output, go to the troubleshooting page and look for help.
+
+**Congratulations on transpiling your first file into WoW compatible LUA!**
+
+You may find the generated files in the `dist` folder that has been created. There you can find your transpiled `MyAwesomeAddon.lua`, the `.toc` file according to your addon and the embedded framework. Copy this files into your WoW `addon` folder and start the game!
+
+Watch for the generated output on the default console and be happy 👍 
