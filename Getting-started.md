@@ -90,7 +90,7 @@ After changing the placeholder text and saving the file, you should be able to s
 
 ## Hello world addon
 
-> Ready to rumble, let talk about code.
+> Ready to rumble, lets talk about code.
 
 You should start by creating a source folder called `src` and create a file eg. `MyAwesomeAddon.ts`. The `.ts` extension shows your IDE that this is a Typescript file so syntax highlighting andautocompletion will start working.
 
