@@ -16,7 +16,7 @@ The `core` module is the base of this framework. Its entry path is: `@wartoshika
 > If you target the core index file when importing classes, all the above declared sub modules will be appended to your addon.
 
 **These are the core topics and wiki pages:**
-- Observables and Promises
+- [Observables and Promises](https://github.com/wartoshika/wow-QhunCoreTS/wiki/Observables-and-Promises)
 - Bootstrap at the correct time
 - Debugging made easy
 - Available decorators explained
