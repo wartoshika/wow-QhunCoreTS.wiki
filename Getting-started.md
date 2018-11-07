@@ -12,7 +12,7 @@ After having Node.js and a favorite IDE installed, setup an empty Typescript pro
 
 ## Dependency management
 
-**QhunCoreTS** is a framework that is embeded in your addon. So where do i find this framework? The answer ist simple. You need to add dependencies to your addon.
+**QhunCoreTS** is a framework that is embeded in your addon. So where do I find this framework? The answer ist simple. You need to add dependencies to your addon.
 
 To install dependencies in a Node.js environment you have to use the console `View -> Terminal` *(VSCode)* and type the following commands:
 
@@ -65,7 +65,7 @@ You now need to alter the file contents to reflect this code block:
 }
 ```
 
-To get a deeper unterstanding of what the `tsconfig.json` file does, visit the [Typescript handbook pages](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html).
+To get a deeper understanding of what the `tsconfig.json` file does, visit the [Typescript handbook pages](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html).
 
 `qhun-transpiler.json`
 ```json
