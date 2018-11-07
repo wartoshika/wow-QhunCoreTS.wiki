@@ -86,7 +86,7 @@ To get a deeper understanding of what the `tsconfig.json` file does, visit the [
 }
 ```
 
-After changing the placeholder text and saving the file, you shoule be able to start building the actual addon. If you want to get a deeper understanding of the `qhun-transpiler.json` file, read the [documentation](https://github.com/wartoshika/qhun-transpiler#requirements-and-usage-when-using-the-json-based-setup).
+After changing the placeholder text and saving the file, you should be able to start building the actual addon. If you want to get a deeper understanding of the `qhun-transpiler.json` file, read the [documentation](https://github.com/wartoshika/qhun-transpiler#requirements-and-usage-when-using-the-json-based-setup).
 
 ## Hello world addon
 
