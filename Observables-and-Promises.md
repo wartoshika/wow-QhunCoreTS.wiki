@@ -54,6 +54,8 @@ Promises are a one time asynchronous request/response thing. They can be resolve
 **One example for Promises**: I shall get notified when i raise from the dead.
 
 ```ts
+import { EventUtil } from "@wartoshika/wow-qhun-core-ts/src/core";
+
 EventUtil.getPromise("PLAYER_ALIVE", 10000).done(() => {
     print("I am alive!");
 }, reason => {
