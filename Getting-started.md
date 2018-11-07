@@ -1,4 +1,4 @@
-To write an addon in LUA you just simply need a text editor and save the file along with some other files into the `addon` folder of your World of Warcraft client. Writing in Typescript is a bit more complex on the setup side **but it worth the short extra time**.
+To write an addon in LUA you just simply need a text editor and save the file along with some other files into the `addon` folder of your World of Warcraft client. Writing in Typescript is a bit more complex on the setup side **but it's worth the short extra time**.
 
 ## IDE and environment
 
