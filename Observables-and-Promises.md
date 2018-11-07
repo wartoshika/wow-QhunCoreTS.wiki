@@ -51,6 +51,16 @@ subscription.unsubscribe();
 
 Promises are a one time asynchronous request/response thing. They can be resolved when the request succeded or rejected when an error occurs. The resolved Promise may have a payload attached.
 
-**One example for Promises**: 
+**One example for Promises**: I shall get notified when i raise from the dead.
+
+```ts
+EventUtil.getPromise("PLAYER_ALIVE", 10000).done(() => {
+    print("I am alive!");
+}, reason => {
+    print("I shall life under the dead...");
+});
+``` 
+
+The promise will try 10 seconds to be resolved via `PLAYER_ALIVE` event. If the timeout exceeds, the promise will be rejected.
 
 > Tip: Every `Observable` can be converted to a `Promise` using `.toPromise()` method on observables.
