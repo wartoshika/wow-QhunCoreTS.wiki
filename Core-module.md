@@ -20,6 +20,6 @@ The `core` module is the base of this framework. Its entry path is: `@wartoshika
 - Bootstrap at the correct time
 - Debugging made easy
 - Available decorators explained
-- Dependency injection and how to use it
+- [Dependency injection and how to use it](https://github.com/wartoshika/wow-QhunCoreTS/wiki/Dependency-injection)
 - Event emitting with typed payload
 - Available util classes
