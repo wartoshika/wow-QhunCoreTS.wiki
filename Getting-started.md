@@ -112,7 +112,7 @@ bootstrapAddon(MyCoolAddon);
 Step by step explanation:
 - `@QhunAddon` is the entrypoint of your Addon.
 - Declaring a class named `MyCoolAddon` with a constructor function
-- Print your hello world string onto the default console in your WoW client
+- Print your _hello world_ string onto the default console in your WoW client
 - Finally the function call to bootstrapAddon outside of your class context will bootstrap your declared addon class by handling over your class name.
 
 You may noticed the usage of the `print` function. **Every LUA and WoW function is available in the Typescript context**!
