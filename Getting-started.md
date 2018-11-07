@@ -92,7 +92,7 @@ After changing the placeholder text and saving the file, you should be able to s
 
 > Ready to rumble, lets talk about code.
 
-You should start by creating a source folder called `src` and create a file eg. `MyAwesomeAddon.ts`. The `.ts` extension shows your IDE that this is a Typescript file so syntax highlighting andautocompletion will start working.
+You should start by creating a source folder called `src` and create a file eg. `MyAwesomeAddon.ts`. The `.ts` extension shows your IDE that this is a Typescript file so syntax highlighting and autocompletion will start working.
 
 ```ts
 import { QhunAddon, bootstrapAddon } from "@wartoshika/wow-qhun-core-ts/src/core";
