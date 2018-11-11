@@ -146,7 +146,7 @@ There should now be the following output on your console:
 
 ```bash
 Added @wartoshika/wow-qhun-core-ts as external module.
-Successfully transpiled 1 files.
+Successfully transpiled X files.
 ```
 
 If you dont received that output, go to the troubleshooting page and look for help.
