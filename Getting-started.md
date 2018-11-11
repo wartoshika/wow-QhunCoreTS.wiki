@@ -18,7 +18,7 @@ To install dependencies in a Node.js environment you have to use the console `Vi
 
 ```shell
 $ npm init -y    # this will create a package.json file for you
-$ npm install --save-dev @wartoshika/wow-QhunCoreTS @wartoshika/wow-declarations @wartoshika/qhun-transpiler     # this will install the framework, wow api declarations and the transpiler
+$ npm install --save-dev @wartoshika/wow-qhun-core-ts     # this will install the framework, wow api declarations and the transpiler
 ```
 
 You may noticed that a directory called `node_modules` has been created. This is the place where Node.js stores installed dependencies and add them to your `package.json` file.
@@ -110,6 +110,7 @@ bootstrapAddon(MyCoolAddon);
 ```
 
 Step by step explanation:
+- The first import statement imports `QhunAddon` and `bootstrapAddon` from the frameworks `core` module. Since no class is available in your file context you must import nessesary classes and functions from other files.
 - `@QhunAddon` is the entrypoint of your Addon.
 - Declaring a class named `MyCoolAddon` with a constructor function
 - Print your _hello world_ string onto the default console in your WoW client
